@@ -25,7 +25,7 @@ We built a **smart waste reporting platform** that:
  Gamification System
 * Users earn points for reporting waste
 * Leaderboard to encourage competition
-* Badges & levels (Eco Warrior 🌱, Clean Hero 🏆)
+* Badges & levels (Eco Warrior, Clean Hero )
 
 ---
 
